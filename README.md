@@ -29,3 +29,10 @@ Legacy traffic management systems rely on rigid, pre-programmed time slices. The
 
 ## 🏗️ System Architecture
 The system consists of two independent control nodes (Lane A and Lane B) configured in a decentralized mesh topology. Each node autonomously drives a localized sensor subsystem and structuralizes its environment before serializing data packets across the wireless RF medium.
+
+## 🔌 Hardware Components
+* **Microcontroller:** 2x ATmega328P (Arduino Uno platform) - Baseband processing and algorithmic control.
+* **Wireless Transceiver:** 2x HC-05 Bluetooth Modules - Emulates the wireless peer-to-peer data link layer over UART.
+* **Proximity Sensor:** 2x HC-SR04 Ultrasonic Sensors - Monitors lane occupancy using time-of-flight (ToF) acoustic calculations.
+* **Configuration Jumper:** 1x Hardware Strap Pin (Digital Pin 6) - Sets localized node identity.
+* **Signal Layout:** High-brightness LEDs - Representing physical traffic lights and data monitoring indicators.
